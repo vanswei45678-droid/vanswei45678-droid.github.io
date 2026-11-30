@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 03:04:12+08:00",
+  "updated_at": "2026-11-30 12:00:11+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -107,6 +107,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-3da220d7e6562ca4",
+      "category": "重大新闻",
+      "title": "新三板“万里行”｜一财走进华创合成：深耕中成药、创新药研发，全球化布局提速 挂牌新三板十年有余的华创合成，是一家医药企业，也是陕西省“专精特新”中小企业，公司近",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103459599.html",
+      "published_at": "2026-11-30",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-1e4e9dd467bf3400",
+      "category": "重大新闻",
+      "title": "A股四大股指开盘涨跌不一，华为鸿蒙概念领涨 盘面上，半导体、通信设备、电网设备板块活跃。 5 6686 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103459311.html",
+      "published_at": "2026-11-30",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-96e9edfc1d69831a",
+      "category": "重大新闻",
+      "title": "新华时评丨稳市场才能更好稳预期强信心 稳住市场，就是稳住预期，对巩固经济稳中向好态势意义重大。 3648 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103459107.html",
+      "published_at": "2026-11-30",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-d0cc395ea503c9fc",
+      "category": "重大新闻",
+      "title": "盘前必读丨央行发布2026年金融稳定报告；A股重要调整今起实施 机构认为，跨年行情值得期待，优先关注科技成长板块机会。 8 35330 3小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103459063.html",
+      "published_at": "2026-11-30",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-30bdbfbdd66896a8",
+      "category": "重大新闻",
+      "title": "AI加速新材料研发，如何从单点创新走向产业协同 AI 加速新材料研发并实现产业化，关键在于跨越数据治理、实验验证及生态协作等多重关口。 5 15118 昨天 2",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103459000.html",
+      "published_at": "2026-11-30",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-30bdbfbdd66896a8",
       "category": "重大新闻",
@@ -1716,76 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-0c7d69a6c7853817",
-      "category": "重大新闻",
-      "title": "“老登”之争一年后，中际旭创终究没跑赢贵州茅台 四只AI千元股全部跌回茅台之下，风格的钟摆永远在摆动 9228 昨天 20:25",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103450862.html",
-      "published_at": "2026-11-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-7ac6e6db4a1962b8",
-      "category": "重大新闻",
-      "title": "首批主动ETF首日成交超80亿，投资者重选择、管理人拼能力 主动ETF是创新产品，投资者在投资时需要注意哪些关键信息？ 8825 昨天 22:07",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103451014.html",
-      "published_at": "2026-11-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-9e8de6d6e23859c1",
-      "category": "重大新闻",
-      "title": "主动ETF助力长钱入市，稳市组合拳催化A股修复 政策是此轮反弹最核心催化，但并非唯一驱动因素。 7058 昨天 21:13",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103450937.html",
-      "published_at": "2026-11-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-0c7d69a6c7853817",
-      "category": "重大新闻",
-      "title": "“老登”之争一年后，中际旭创终究没跑赢贵州茅台 四只AI千元股全部跌回茅台之下，风格的钟摆永远在摆动 8050 昨天 20:25",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103450862.html",
-      "published_at": "2026-11-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f9d5c7a23ce088cc",
-      "category": "重大新闻",
-      "title": "晚间公告丨11月23日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 3369 43分钟前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103450637.html",
-      "published_at": "2026-11-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-11-30 03:04:12+08:00",
+  "last_checked_at": "2026-11-30 12:00:11+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 68252,
+    "rows": 68473,
     "covered_stocks": 5564,
-    "notice_rows": 33264,
-    "stock_news_rows": 34988,
+    "notice_rows": 33282,
+    "stock_news_rows": 35191,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
