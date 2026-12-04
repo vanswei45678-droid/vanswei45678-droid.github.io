@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 01:40:28+08:00",
+  "updated_at": "2026-12-05 03:38:17+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -110,7 +110,7 @@
     {
       "id": "auto-yicai-d2f4735273d2f73f",
       "category": "重大新闻",
-      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 2098",
+      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 2470",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103468876.html",
@@ -170,6 +170,20 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103468820.html",
+      "published_at": "2026-12-05",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-d2f4735273d2f73f",
+      "category": "重大新闻",
+      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 2098",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103468876.html",
       "published_at": "2026-12-05",
       "symbols": [
         "A股"
@@ -1772,20 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-6ca2fa2b44e8ab19",
-      "category": "重大新闻",
-      "title": "晚间公告丨11月27日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 10 54674 11-27 18:37",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103458096.html",
-      "published_at": "2026-11-29",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-05 01:40:28+08:00",
+  "last_checked_at": "2026-12-05 03:38:17+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 68954,
+    "rows": 68958,
     "covered_stocks": 5449,
     "notice_rows": 36145,
-    "stock_news_rows": 32809,
+    "stock_news_rows": 32813,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
