@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 03:10:19+08:00",
+  "updated_at": "2026-12-06 11:47:42+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -108,9 +108,23 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-63403b5c9c555501",
+      "category": "重大新闻",
+      "title": "下周关注丨纳斯达克交易所将延长交易时间，这些投资机会最靠谱 纳斯达克交易所将延长交易时间；11月CPI、PPI数据将公布；美联储将公布利率决议…… 21690 ",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103469563.html",
+      "published_at": "2026-12-06",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-d2f4735273d2f73f",
       "category": "重大新闻",
-      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 5 78",
+      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 5 87",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103468876.html",
@@ -156,6 +170,20 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103468821.html",
+      "published_at": "2026-12-06",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-d2f4735273d2f73f",
+      "category": "重大新闻",
+      "title": "头部创投机构展望2027年：投AI仍是最大共识 在多位头部机构创始人看来，中国AI发展无须复制美国的路径，更多要思考利用中国的优势、现有基础可以做什么 5 78",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103468876.html",
       "published_at": "2026-12-06",
       "symbols": [
         "A股"
@@ -1758,34 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f6e6c27437cb2c6f",
-      "category": "重大新闻",
-      "title": "A股重要指数调整，万科A被调出深证100 深圳证券交易所和深圳证券信息有限公司决定于2026年12月14日对深证成指、创业板指、深证100、创业板50等指数实施",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103458410.html",
-      "published_at": "2026-11-29",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-81e4ef0b6b2565fa",
-      "category": "重大新闻",
-      "title": "下周关注丨融资保证金比例下限将下调至80%，这些投资机会最靠谱 融资保证金比例下限将下调至80%；11月PMI数据将公布；多个会议将陆续召开。 4206 4小时",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103458750.html",
-      "published_at": "2026-11-29",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-06 03:10:19+08:00",
+  "last_checked_at": "2026-12-06 11:47:42+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 67328,
+    "rows": 67338,
     "covered_stocks": 5430,
     "notice_rows": 35066,
-    "stock_news_rows": 32262,
+    "stock_news_rows": 32272,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
