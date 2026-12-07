@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 12:06:02+08:00",
+  "updated_at": "2026-12-07 14:15:31+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -108,6 +108,76 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-d244f075505c9233",
+      "category": "重大新闻",
+      "title": "美股启动23小时交易，港股定价逻辑生变？ 美股“加时”，港股跟进。 7895 30分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103470782.html",
+      "published_at": "2026-12-07",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-73f4adf283aaa465",
+      "category": "重大新闻",
+      "title": "袁记食品挂牌上市：单店运营效率提升，全球化增长曲线验证 7492 4小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103470355.html",
+      "published_at": "2026-12-07",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-cfc634f899197e07",
+      "category": "重大新闻",
+      "title": "A股四大指数集体低开，黄金、消费等板块逆势上涨 盘面上，AI硬件侧普跌，光芯片、覆铜板指数跌幅居前。 8949 4小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103470249.html",
+      "published_at": "2026-12-07",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-52ea911b313c3f07",
+      "category": "重大新闻",
+      "title": "盘前必读丨事关上市公司治理，证监会最新发声；美股开启23小时交易机制 机构认为，反弹进入验证期，行情或以结构性为主。 25844 6小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103470007.html",
+      "published_at": "2026-12-07",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-4d506e9a179af6b4",
+      "category": "重大新闻",
+      "title": "A股“稳市一周”哪些事项落地？资金进场、监管升级 “稳市一周”，具体有哪些事项落地？第一财经记者12月6日获得数据显示，股票型ETF净申购持续增加，场内融资买入",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103469843.html",
+      "published_at": "2026-12-07",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-73f4adf283aaa465",
       "category": "重大新闻",
       "title": "袁记食品挂牌上市：单店运营效率提升，全球化增长曲线验证 4113 2小时前",
@@ -142,20 +212,6 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103470007.html",
-      "published_at": "2026-12-07",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-4d506e9a179af6b4",
-      "category": "重大新闻",
-      "title": "A股“稳市一周”哪些事项落地？资金进场、监管升级 “稳市一周”，具体有哪些事项落地？第一财经记者12月6日获得数据显示，股票型ETF净申购持续增加，场内融资买入",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103469843.html",
       "published_at": "2026-12-07",
       "symbols": [
         "A股"
@@ -1730,62 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-989803f617f3f144",
-      "category": "重大新闻",
-      "title": "加仓 1199 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103460232.html",
-      "published_at": "2026-11-30",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-07d6049b1196d147",
-      "category": "重大新闻",
-      "title": "晓数点｜12月财经日历请查收！ 一图速览>> 2656 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103460204.html",
-      "published_at": "2026-11-30",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-391c459cbb160482",
-      "category": "重大新闻",
-      "title": "A股半天成交近1.5万亿元，市场期待跨年行情｜市场观察 “国家队”托底稳定市场预期。 10分钟前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103459775.html",
-      "published_at": "2026-11-30",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-3da220d7e6562ca4",
-      "category": "重大新闻",
-      "title": "新三板“万里行”｜一财走进华创合成：深耕中成药、创新药研发，全球化布局提速 挂牌新三板十年有余的华创合成，是一家医药企业，也是陕西省“专精特新”中小企业，公司近",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103459599.html",
-      "published_at": "2026-11-30",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-07 12:06:02+08:00",
+  "last_checked_at": "2026-12-07 14:15:31+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 65635,
+    "rows": 65674,
     "covered_stocks": 5416,
-    "notice_rows": 33900,
-    "stock_news_rows": 31735,
+    "notice_rows": 33901,
+    "stock_news_rows": 31773,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
