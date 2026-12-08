@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 08:14:05+08:00",
+  "updated_at": "2026-12-08 08:53:01+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -110,7 +110,7 @@
     {
       "id": "auto-yicai-9925085bae1fa604",
       "category": "重大新闻",
-      "title": "盘前必读丨事关社保基金，两部门重要发布；美股全线下挫芯片股遭重创 机构认为，指数短期震荡整固，等待量能再次放大。 6分钟前",
+      "title": "盘前必读丨事关社保基金，两部门重要发布；美股全线下挫芯片股遭重创 机构认为，指数短期震荡整固，等待量能再次放大。 15583 45分钟前",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103471919.html",
@@ -128,6 +128,62 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103471773.html",
+      "published_at": "2026-12-08",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-3d1e977c9848a70f",
+      "category": "重大新闻",
+      "title": "摩尔线程解禁日天量换手，资金博弈国产算力兑现节奏 上市一年解禁首日，摩尔线程盘中创249.23元新低后收红 11987 昨天 20:45",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103471620.html",
+      "published_at": "2026-12-08",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-b298d390ca8b02da",
+      "category": "重大新闻",
+      "title": "主动权益基金不到两成赚钱，年末冲刺谁能笑到最后？ 翻倍基清零背后：基金经理的年终考如何交卷？ 6376 昨天 20:33",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103471589.html",
+      "published_at": "2026-12-08",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-25d4f8ff9b856fba",
+      "category": "重大新闻",
+      "title": "晚间公告丨12月7日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 42522 昨天 19:00",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103471407.html",
+      "published_at": "2026-12-08",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-9925085bae1fa604",
+      "category": "重大新闻",
+      "title": "盘前必读丨事关社保基金，两部门重要发布；美股全线下挫芯片股遭重创 机构认为，指数短期震荡整固，等待量能再次放大。 6分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103471919.html",
       "published_at": "2026-12-08",
       "symbols": [
         "A股"
@@ -1730,62 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-4cf493fab093dead",
-      "category": "重大新闻",
-      "title": "收盘｜上证指数跌0.58% 云游戏板块走低 沪深两市成交额1.9万亿，较上一个交易日缩量4242亿。 2749 4小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103462374.html",
-      "published_at": "2026-12-01",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-92e99b797c87fd94",
-      "category": "重大新闻",
-      "title": "新三板“万里行”｜一财走进恒神股份：碳纤维“单项冠军”企业，如何实现全产业链突围？ 成立近20年的恒神股份，深耕碳纤维新材料领域，入选国家级制造业单项冠军企业。",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103461708.html",
-      "published_at": "2026-12-01",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-83123435ec41dd58",
-      "category": "重大新闻",
-      "title": "盘前必读丨美股芯片股光通信大爆发；中石油联手宇树组建新公司 机构认为，政策带来积极预期与潜在资金，超跌板块具备反弹条件。 17分钟前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103461082.html",
-      "published_at": "2026-12-01",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-3f97b0b130f5f25f",
-      "category": "重大新闻",
-      "title": "晓数点｜一图速览11月A股月报 四大指数11月均累计上涨，卡莱特问鼎月度最牛股，寒武纪股价重回千元，主力抛售比亚迪>> 2904 昨天 22:16",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103460924.html",
-      "published_at": "2026-12-01",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-08 08:14:05+08:00",
+  "last_checked_at": "2026-12-08 08:53:01+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 67023,
+    "rows": 67024,
     "covered_stocks": 5429,
     "notice_rows": 34740,
-    "stock_news_rows": 32283,
+    "stock_news_rows": 32284,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
