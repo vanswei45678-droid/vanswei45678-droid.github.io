@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:23:02+08:00",
+  "updated_at": "2026-12-09 17:40:13+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -107,6 +107,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-5792181766d65542",
+      "category": "重大新闻",
+      "title": "连板股追踪丨A股今日共55只个股涨停 电科网安5连板 一图速览今日连板股>> 2470 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103474834.html",
+      "published_at": "2026-12-09",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-6b58f7732a665384",
+      "category": "重大新闻",
+      "title": "收盘｜上证指数跌0.12% 量子科技板块走高 沪深两市成交额1.42万亿，较上一个交易日缩量1359亿。 6593 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103474788.html",
+      "published_at": "2026-12-09",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-59b0bdd536d44f2b",
+      "category": "重大新闻",
+      "title": "A股四大指数集体低开，贵金属、通信设备等板块回调 市场逾4000股下跌。 5322 8小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103474171.html",
+      "published_at": "2026-12-09",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-e99c95768a9776ef",
+      "category": "重大新闻",
+      "title": "盘前必读丨事关新一代通信网建设，工信部重磅部署；东山精密签下51亿元大项目 机构认为，市场震荡筑底，等待方向明确。 30866 9小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103473970.html",
+      "published_at": "2026-12-09",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-4e5c6390e98b34ce",
+      "category": "重大新闻",
+      "title": "资本市场稳市重点明晰，增量政策值得期待 常态化资金保障、投融资改革配套细则等具体举措，有望进一步明确。 22372 昨天 22:32",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103473768.html",
+      "published_at": "2026-12-09",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-6b58f7732a665384",
       "category": "重大新闻",
@@ -1716,76 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-04acaa28cebb8d1e",
-      "category": "重大新闻",
-      "title": "盘前必读丨新央企中国特种化工集团组建；富时罗素中国指数系列调整 机构认为，稳市信号提振信心，震荡修复值得期待。 8360 28分钟前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103465356.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-2f9cd3f3116eca5e",
-      "category": "重大新闻",
-      "title": "A股多路资金悄然进场，机构跨年布局策略分化 告别开门红执念，公募回归中长期产品规划。 16234 昨天 21:13",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103465053.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-a41b23faeb4c83f4",
-      "category": "重大新闻",
-      "title": "会计差错之后再被立案，嘉和美康业绩亏损、现金流常年失血 自查发现，该公司2022年、2023年年度报告因成本确认存在跨期错报、存货跌价准备计提不足而存在会计差错",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103465004.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-059c6eacf767729a",
-      "category": "重大新闻",
-      "title": "昇腾产业链批量涨停，订单兑现待验证 国产算力逻辑切换，从供给约束博弈转向有效算力交付比拼 20233 昨天 20:52",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103465003.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-ad967548c4fb0e78",
-      "category": "重大新闻",
-      "title": "看涨 13072 昨天 19:00",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103464778.html",
-      "published_at": "2026-12-03",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-09 15:23:02+08:00",
+  "last_checked_at": "2026-12-09 17:40:13+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 69685,
-    "covered_stocks": 5450,
-    "notice_rows": 36528,
-    "stock_news_rows": 33157,
+    "rows": 68465,
+    "covered_stocks": 5442,
+    "notice_rows": 35216,
+    "stock_news_rows": 33250,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
