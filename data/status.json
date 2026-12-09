@@ -55,11 +55,11 @@
     },
     "market": {
       "status": "success",
-      "rows": 24316,
-      "started_at": "2026-12-09T06:19:59+08:00",
-      "finished_at": "2026-12-09T06:20:20+08:00",
-      "latest_date": "20261208",
-      "total_cached_rows": 34314,
+      "rows": 24319,
+      "started_at": "2026-12-09T14:51:01+08:00",
+      "finished_at": "2026-12-09T14:51:22+08:00",
+      "latest_date": "20261209",
+      "total_cached_rows": 34317,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -102,7 +102,7 @@
         },
         "DX-Y.NYB": {
           "status": "success",
-          "rows": 1745,
+          "rows": 1746,
           "source": "Yahoo Finance / yfinance"
         },
         "AAPL": {
@@ -147,22 +147,22 @@
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1699,
+          "rows": 1700,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1699,
+          "rows": 1700,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34314
+      "cached_rows": 34317
     },
     "global_macro": {
       "status": "success",
       "rows": 2,
-      "started_at": "2026-12-09T06:20:20+08:00",
-      "finished_at": "2026-12-09T06:31:52+08:00",
+      "started_at": "2026-12-09T14:51:22+08:00",
+      "finished_at": "2026-12-09T15:02:54+08:00",
       "latest_date": "20261207",
       "total_cached_rows": 30154,
       "source_details": {
@@ -302,8 +302,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-09T06:33:01+08:00",
-      "finished_at": "2026-12-09T06:33:01+08:00",
+      "started_at": "2026-12-09T15:02:54+08:00",
+      "finished_at": "2026-12-09T15:02:54+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -371,11 +371,11 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261209",
-      "rows": 69517,
-      "cached_rows": 69517,
-      "covered_stocks": 5449,
+      "rows": 69685,
+      "cached_rows": 69685,
+      "covered_stocks": 5450,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600677.SH: KeyError('code')；600672.SH: KeyError('code')；600670.SH: KeyError('code')"
+      "error": "600670.SH: KeyError('code')；600669.SH: KeyError('code')；600659.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -386,7 +386,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-09T06:46:07+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "all"
+  "updated_at": "2026-12-09T15:23:12+08:00",
+  "overall_status": "success",
+  "last_update_mode": "global"
 }
