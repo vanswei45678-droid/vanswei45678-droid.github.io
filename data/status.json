@@ -55,11 +55,11 @@
     },
     "market": {
       "status": "success",
-      "rows": 24346,
-      "started_at": "2026-12-11T12:20:25+08:00",
-      "finished_at": "2026-12-11T12:20:49+08:00",
+      "rows": 24347,
+      "started_at": "2026-12-11T19:38:27+08:00",
+      "finished_at": "2026-12-11T19:38:48+08:00",
       "latest_date": "20261211",
-      "total_cached_rows": 34344,
+      "total_cached_rows": 34345,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -102,7 +102,7 @@
         },
         "DX-Y.NYB": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "AAPL": {
@@ -156,13 +156,13 @@
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34344
+      "cached_rows": 34345
     },
     "global_macro": {
       "status": "success",
       "rows": 2,
-      "started_at": "2026-12-11T12:20:49+08:00",
-      "finished_at": "2026-12-11T12:32:21+08:00",
+      "started_at": "2026-12-11T19:38:48+08:00",
+      "finished_at": "2026-12-11T19:50:19+08:00",
       "latest_date": "20261209",
       "total_cached_rows": 30158,
       "source_details": {
@@ -302,8 +302,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-11T12:33:30+08:00",
-      "finished_at": "2026-12-11T12:33:30+08:00",
+      "started_at": "2026-12-11T19:50:19+08:00",
+      "finished_at": "2026-12-11T19:50:19+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -368,11 +368,11 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261211",
-      "rows": 63819,
-      "cached_rows": 63819,
-      "covered_stocks": 5375,
+      "rows": 55705,
+      "cached_rows": 55705,
+      "covered_stocks": 5274,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600677.SH: KeyError('code')；600652.SH: KeyError('code')；600680.SH: KeyError('code')"
+      "error": "600672.SH: KeyError('code')；600700.SH: KeyError('code')；600680.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -383,7 +383,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-11T12:54:49+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "all"
+  "updated_at": "2026-12-11T20:27:47+08:00",
+  "overall_status": "success",
+  "last_update_mode": "global"
 }
