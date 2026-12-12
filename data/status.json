@@ -4,8 +4,8 @@
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-12T12:07:09+08:00",
-      "finished_at": "2026-12-12T12:07:33+08:00",
+      "started_at": "2026-12-13T00:52:21+08:00",
+      "finished_at": "2026-12-13T00:52:41+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,8 +46,8 @@
     "liquidity": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-12T12:07:33+08:00",
-      "finished_at": "2026-12-12T12:07:35+08:00",
+      "started_at": "2026-12-13T00:52:41+08:00",
+      "finished_at": "2026-12-13T00:52:42+08:00",
       "error": "DataFetchError('DR与Shibor数据源均失败')",
       "cached_rows": 5056,
       "latest_date": "20261113",
@@ -370,12 +370,12 @@
     },
     "messages": {
       "status": "partial",
-      "latest_date": "20261212",
-      "rows": 68693,
-      "cached_rows": 68693,
-      "covered_stocks": 5416,
+      "latest_date": "20261213",
+      "rows": 68597,
+      "cached_rows": 68597,
+      "covered_stocks": 5417,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600672.SH: KeyError('code')；600669.SH: KeyError('code')；600786.SH: KeyError('code')"
+      "error": "600672.SH: KeyError('code')；600677.SH: KeyError('code')；600669.SH: KeyError('code')"
     },
     "market_tracking": {
       "status": "success",
@@ -386,7 +386,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-12T21:54:08+08:00",
-  "overall_status": "success",
-  "last_update_mode": "global"
+  "updated_at": "2026-12-13T01:12:21+08:00",
+  "overall_status": "partial",
+  "last_update_mode": "macro"
 }
