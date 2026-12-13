@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 18:13:13+08:00",
+  "updated_at": "2026-12-13 19:47:31+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -108,9 +108,23 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-8f5553f9374e1552",
+      "category": "重大新闻",
+      "title": "晚间公告丨12月13日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 15分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480105.html",
+      "published_at": "2026-12-13",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-c81f3870e97fe54b",
       "category": "重大新闻",
-      "title": "机构论后市丨年底阶段建议等待海外压力测试落地；重点关注三方面配置机会 A股后市怎么走？看看机构怎么说。 796 14分钟前",
+      "title": "机构论后市丨年底阶段建议等待海外压力测试落地；重点关注三方面配置机会 A股后市怎么走？看看机构怎么说。 2315 1小时前",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103480079.html",
@@ -142,6 +156,34 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103479931.html",
+      "published_at": "2026-12-13",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-05c7cd301609443a",
+      "category": "重大新闻",
+      "title": "下周关注丨11月份国民经济运行情况将公布，这些投资机会最靠谱 11月份国民经济运行情况将公布；多条指数编制方案将修订实施；多个产业大会将陆续召开...... 9",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103479921.html",
+      "published_at": "2026-12-13",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-c81f3870e97fe54b",
+      "category": "重大新闻",
+      "title": "机构论后市丨年底阶段建议等待海外压力测试落地；重点关注三方面配置机会 A股后市怎么走？看看机构怎么说。 796 14分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480079.html",
       "published_at": "2026-12-13",
       "symbols": [
         "A股"
@@ -1744,48 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-86f2a02f47009cf2",
-      "category": "重大新闻",
-      "title": "连板股追踪丨A股今日共111只个股涨停 这只量子科技概念股4连板 人形机器人概念股夏厦精密2连板。一图速览今日连板股>> 2532 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103473016.html",
-      "published_at": "2026-12-08",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-893fea715577b363",
-      "category": "重大新闻",
-      "title": "收盘｜沪指涨1.08% 军工股走强 全市场超5200只个股上涨，超百股涨停。 8298 2小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103472999.html",
-      "published_at": "2026-12-08",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-2f23b8598e30f172",
-      "category": "重大新闻",
-      "title": "港交所联手上金所推黄金期货，新品种价值何在？专家解读来了 港交所将与上海黄金交易所合作推出以人民币计价、实物交割的黄金期货合约。 7 12018 3小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103472826.html",
-      "published_at": "2026-12-08",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-13 18:13:13+08:00",
+  "last_checked_at": "2026-12-13 19:47:31+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 68616,
+    "rows": 68612,
     "covered_stocks": 5417,
-    "notice_rows": 38033,
-    "stock_news_rows": 30583,
+    "notice_rows": 38034,
+    "stock_news_rows": 30578,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
