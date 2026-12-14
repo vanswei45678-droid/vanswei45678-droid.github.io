@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 00:16:18+08:00",
+  "updated_at": "2026-12-14 10:25:25+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -108,9 +108,37 @@
   ],
   "items": [
     {
+      "id": "auto-yicai-f95efe0c6f24568e",
+      "category": "重大新闻",
+      "title": "A股四大股指集体高开，游戏板块走强 盘面上，游戏、华为昇腾、ChatGPT板块走强。 2656 43分钟前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480522.html",
+      "published_at": "2026-12-14",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-06cc58bb7eb6e800",
+      "category": "重大新闻",
+      "title": "盘前必读丨A股多只重要指数样本调整；证监会严查晶华微财务造假 机构认为，提高配置积极性，重视成长资产弹性与消费相对优势。 27518 2小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480261.html",
+      "published_at": "2026-12-14",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
       "id": "auto-yicai-b1944a6880917938",
       "category": "重大新闻",
-      "title": "多方呵护资本市场，稳市部署转向制度化 A股内在稳定性有望持续增强。 6376 昨天 21:35",
+      "title": "多方呵护资本市场，稳市部署转向制度化 A股内在稳定性有望持续增强。 33873 昨天 21:35",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103480155.html",
@@ -128,6 +156,34 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103480121.html",
+      "published_at": "2026-12-14",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-b5a71a62bc31220e",
+      "category": "重大新闻",
+      "title": "目标估值约1.67万亿，DeepSeek上市传闻引发概念股躁动 万亿市值的大模型“巨无霸”要来了吗？ 22496 昨天 20:22",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480120.html",
+      "published_at": "2026-12-14",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-b1944a6880917938",
+      "category": "重大新闻",
+      "title": "多方呵护资本市场，稳市部署转向制度化 A股内在稳定性有望持续增强。 6376 昨天 21:35",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103480155.html",
       "published_at": "2026-12-14",
       "symbols": [
         "A股"
@@ -1730,62 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-4e5c6390e98b34ce",
-      "category": "重大新闻",
-      "title": "资本市场稳市重点明晰，增量政策值得期待 常态化资金保障、投融资改革配套细则等具体举措，有望进一步明确。 5632 昨天 22:32",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103473768.html",
-      "published_at": "2026-12-09",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-468a6e12e80ec165",
-      "category": "重大新闻",
-      "title": "国资委定调 \"坚决合并精简\" ，光伏底部并购整合有望提速 本轮央企整合有望为光伏产能出清和供需再平衡打开新的路径。 6004 昨天 22:24",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103473750.html",
-      "published_at": "2026-12-09",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-4d540f0d5c25299e",
-      "category": "重大新闻",
-      "title": "科技投资的中场思考：穿越估值波动，锚定长期确定性 探寻科技投资下半场的确定性与价值锚点。 3927 昨天 21:04",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103473615.html",
-      "published_at": "2026-12-09",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-b1a6d05fb4944f5e",
-      "category": "重大新闻",
-      "title": "晚间公告丨12月8日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 23953 昨天 18:51",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103473383.html",
-      "published_at": "2026-12-09",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-14 00:16:18+08:00",
+  "last_checked_at": "2026-12-14 10:25:25+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 68102,
-    "covered_stocks": 5413,
-    "notice_rows": 38034,
-    "stock_news_rows": 30068,
+    "rows": 66751,
+    "covered_stocks": 5394,
+    "notice_rows": 36611,
+    "stock_news_rows": 30140,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
