@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 09:51:58+08:00",
+  "updated_at": "2026-12-19 12:00:09+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -110,7 +110,7 @@
     {
       "id": "auto-yicai-1802addc605ae13d",
       "category": "重大新闻",
-      "title": "沪市REITs迎统一“标尺”，两只上证REITs指数将发布 上证REITs全收益指数和上证REITs价格指数将于2026年12月21日正式发布。 4051 昨天",
+      "title": "沪市REITs迎统一“标尺”，两只上证REITs指数将发布 上证REITs全收益指数和上证REITs价格指数将于2026年12月21日正式发布。 5632 昨天",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103497594.html",
@@ -142,6 +142,48 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103497357.html",
+      "published_at": "2026-12-19",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-f6d85d3c4d896a74",
+      "category": "重大新闻",
+      "title": "“930新规”落地近三月：4家投顾集中领罚，平台与机构两端同步收口 《金融产品网络营销管理办法》实施将满三个月，合规账单开始集中兑现。 14033 昨天 19:",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103497342.html",
+      "published_at": "2026-12-19",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-630139dead651736",
+      "category": "重大新闻",
+      "title": "晚间公告丨12月18日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 41964 昨天 18:38",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103497290.html",
+      "published_at": "2026-12-19",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-1802addc605ae13d",
+      "category": "重大新闻",
+      "title": "沪市REITs迎统一“标尺”，两只上证REITs指数将发布 上证REITs全收益指数和上证REITs价格指数将于2026年12月21日正式发布。 4051 昨天",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103497594.html",
       "published_at": "2026-12-19",
       "symbols": [
         "A股"
@@ -1744,48 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f7d83e22997eb584",
-      "category": "重大新闻",
-      "title": "稳市要“积极有为”！中央财办明确多部门协同稳市，证监会表态“全力守护”稳定大局 “关键时刻该出手时就出手，及时阻断外部市场风险冲击。”中央财办有关负责人12月1",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103481730.html",
-      "published_at": "2026-12-15",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-fccad20ab0f9b62d",
-      "category": "重大新闻",
-      "title": "晚间公告丨12月14日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 34090 昨天 18:51",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103481647.html",
-      "published_at": "2026-12-15",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-2b6df2176bb7219f",
-      "category": "重大新闻",
-      "title": "五年成交800亿元，碳市场如何从“有价”走向“有效” “希望碳价逐渐成为一种普通而重要的经济参数，持续进入生产、投资、融资和贸易决策。” 22分钟前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103481804.html",
-      "published_at": "2026-12-14",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-19 09:51:58+08:00",
+  "last_checked_at": "2026-12-19 12:00:09+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 72641,
+    "rows": 72644,
     "covered_stocks": 5452,
-    "notice_rows": 40622,
-    "stock_news_rows": 32019,
+    "notice_rows": 40623,
+    "stock_news_rows": 32021,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
