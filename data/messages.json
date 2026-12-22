@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 01:54:57+08:00",
+  "updated_at": "2026-12-23 02:22:58+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -110,7 +110,7 @@
     {
       "id": "auto-yicai-f97f7c9133f65e31",
       "category": "重大新闻",
-      "title": "未来20·2026 A股上市公司成长力年会：从价值发现迈向生态赋能，共探穿越周期新路径 2563 昨天 23:46",
+      "title": "未来20·2026 A股上市公司成长力年会：从价值发现迈向生态赋能，共探穿越周期新路径 2625 昨天 23:46",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103502293.html",
@@ -138,7 +138,7 @@
     {
       "id": "auto-yicai-c0b95f55383ef280",
       "category": "重大新闻",
-      "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账 部分公司是上市以来首次推出三季报分红，还有公司曾修订分配预案，提高了每股派现金额。 3307 昨天",
+      "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账 部分公司是上市以来首次推出三季报分红，还有公司曾修订分配预案，提高了每股派现金额。 3369 昨天",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103502160.html",
@@ -156,6 +156,48 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103502066.html",
+      "published_at": "2026-12-23",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-d1062bd82c8480fd",
+      "category": "重大新闻",
+      "title": "从数倍暴涨到“A字”回撤，存储板块明年或将结构性分化 从 \"印钞机\"行情到“A字”估值回撤 2315 昨天 20:45",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103502068.html",
+      "published_at": "2026-12-23",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-f97f7c9133f65e31",
+      "category": "重大新闻",
+      "title": "未来20·2026 A股上市公司成长力年会：从价值发现迈向生态赋能，共探穿越周期新路径 2563 昨天 23:46",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103502293.html",
+      "published_at": "2026-12-23",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-c0b95f55383ef280",
+      "category": "重大新闻",
+      "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账 部分公司是上市以来首次推出三季报分红，还有公司曾修订分配预案，提高了每股派现金额。 3307 昨天",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103502160.html",
       "published_at": "2026-12-23",
       "symbols": [
         "A股"
@@ -1744,48 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-94602f80b7889e4a",
-      "category": "重大新闻",
-      "title": "A股四大指数集体高开，光刻机、存储芯片等板块走强 市场逾3300股上涨。 5136 1小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103494367.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-ec2a6b7f0a01477c",
-      "category": "重大新闻",
-      "title": "盘前必读丨美股芯片股强劲反弹；科创半导体ETF华夏增持2股 机构认为，大盘或在构筑头肩底，等待新的契机。 26340 3小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103494137.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-48d7e9e51492c2a5",
-      "category": "重大新闻",
-      "title": "一边调仓腾挪一边深耕调研，机构年末筹码向何处集结 从股东名册到调研纪要，震荡收官阶段机构在忙什么 9 6686 昨天 20:55",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493849.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-23 01:54:57+08:00",
+  "last_checked_at": "2026-12-23 02:22:58+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 72280,
+    "rows": 72277,
     "covered_stocks": 5451,
     "notice_rows": 39956,
-    "stock_news_rows": 32324,
+    "stock_news_rows": 32321,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
