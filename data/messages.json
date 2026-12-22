@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:06:40+08:00",
+  "updated_at": "2026-12-23 00:34:01+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -107,6 +107,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-f97f7c9133f65e31",
+      "category": "重大新闻",
+      "title": "未来20·2026 A股上市公司成长力年会：从价值发现迈向生态赋能，共探穿越周期新路径 2067 昨天 23:46",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103502293.html",
+      "published_at": "2026-12-23",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-b9c0a3854b5ece93",
+      "category": "重大新闻",
+      "title": "深度追踪｜中昊芯英财务异常早有迹象，两上市“金主”深陷 “天普股份控制权转让案”的波及名单，又增加了两家上市公司——科德教育（300192.SZ）和艾布鲁（30",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103502270.html",
+      "published_at": "2026-12-23",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-c0b95f55383ef280",
+      "category": "重大新闻",
+      "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账 部分公司是上市以来首次推出三季报分红，还有公司曾修订分配预案，提高了每股派现金额。 2501 昨天",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103502160.html",
+      "published_at": "2026-12-23",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-3fd295911d5625e7",
+      "category": "重大新闻",
+      "title": "份额膨胀遇上中小盘股，华夏基金两只ETF举牌8家科创板公司 这两只ETF举牌上市公司的背后，有两大共同点：一是这两只ETF的份额均在相同标的ETF中位居首位，且",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103502066.html",
+      "published_at": "2026-12-23",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-d1062bd82c8480fd",
+      "category": "重大新闻",
+      "title": "从数倍暴涨到“A字”回撤，存储板块明年或将结构性分化 从 \"印钞机\"行情到“A字”估值回撤 1912 昨天 20:45",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103502068.html",
+      "published_at": "2026-12-23",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-9e49ed4ddbb6f806",
       "category": "重大新闻",
@@ -1716,76 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-48d7e9e51492c2a5",
-      "category": "重大新闻",
-      "title": "一边调仓腾挪一边深耕调研，机构年末筹码向何处集结 从股东名册到调研纪要，震荡收官阶段机构在忙什么 3524 昨天 20:55",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493849.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-0cc1bfdaa2fbcb85",
-      "category": "重大新闻",
-      "title": "2026年千元股浮沉录：从5只同框到茅台独守，AI热度退潮 上半年平均每88天诞生一只千元股，下半年悉数跌破千元 5942 昨天 20:51",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493844.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-747013b5559cbef8",
-      "category": "重大新闻",
-      "title": "加强IPO逆周期调节：下半年受理骤降95%、终止审核增78% 沪深北交易所还有363家企业处于待审核/注册阶段。 3896 昨天 20:50",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493836.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-6fa05567ababd51b",
-      "category": "重大新闻",
-      "title": "晚间公告丨12月16日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 9 22775 昨天 18:55",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493630.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-16095055b142dfb5",
-      "category": "重大新闻",
-      "title": "龙虎榜丨机构今日买入这14股，卖出中京电子1.18亿元 共29只个股出现了机构的身影。 7 4237 昨天 18:06",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493519.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-22 17:06:40+08:00",
+  "last_checked_at": "2026-12-23 00:34:01+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 70560,
-    "covered_stocks": 5438,
-    "notice_rows": 38574,
-    "stock_news_rows": 31986,
+    "rows": 70066,
+    "covered_stocks": 5436,
+    "notice_rows": 37756,
+    "stock_news_rows": 32310,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
