@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 13:42:47+08:00",
+  "updated_at": "2026-12-22 17:06:40+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -107,6 +107,76 @@
     }
   ],
   "items": [
+    {
+      "id": "auto-yicai-9e49ed4ddbb6f806",
+      "category": "重大新闻",
+      "title": "“易中天”领跌，OpenAI新模型加重AI硬件需求担忧 OpenAI新模型预计可大幅降低处理相同业务流量的硬件成本，美国国会通过芯片出口管制法案，两则消息对人工",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103501523.html",
+      "published_at": "2026-12-22",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-03b4b34f057ffcfb",
+      "category": "重大新闻",
+      "title": "连板股追踪丨A股今日共36只个股涨停 这只人形机器人股4连板 人形机器人概念股粤宏远A收获4连板。一图速览今日连板股>> 2129 1小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103501503.html",
+      "published_at": "2026-12-22",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-42ddedccd30e1b2d",
+      "category": "重大新闻",
+      "title": "收盘｜双创指数均跌超3% CPO概念股下挫 沪深两市成交额1.43万亿，较上一个交易日放量741亿。 4454 1小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103501452.html",
+      "published_at": "2026-12-22",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-62ae604b489ab73a",
+      "category": "重大新闻",
+      "title": "A股四大指数集体低开，减肥药、转基因概念股表现活跃 贵金属、汽车整车、半导体板块走低。 7 4206 7小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103500699.html",
+      "published_at": "2026-12-22",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-5a68a372afe7bd9c",
+      "category": "重大新闻",
+      "title": "盘前必读丨美股四连阳，Anthropic入指首日重挫；佰维存储被科创50ETF华夏举牌 机构认为，年底指数仍以横盘震荡为主。 8 24480 8小时前",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103500511.html",
+      "published_at": "2026-12-22",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
     {
       "id": "auto-yicai-62ae604b489ab73a",
       "category": "重大新闻",
@@ -1716,76 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-48d7e9e51492c2a5",
-      "category": "重大新闻",
-      "title": "一边调仓腾挪一边深耕调研，机构年末筹码向何处集结 从股东名册到调研纪要，震荡收官阶段机构在忙什么 3462 昨天 20:55",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493849.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-0cc1bfdaa2fbcb85",
-      "category": "重大新闻",
-      "title": "2026年千元股浮沉录：从5只同框到茅台独守，AI热度退潮 上半年平均每88天诞生一只千元股，下半年悉数跌破千元 5756 昨天 20:51",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493844.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-747013b5559cbef8",
-      "category": "重大新闻",
-      "title": "加强IPO逆周期调节：下半年受理骤降95%、终止审核增78% 沪深北交易所还有363家企业处于待审核/注册阶段。 3803 昨天 20:50",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493836.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-6fa05567ababd51b",
-      "category": "重大新闻",
-      "title": "晚间公告丨12月16日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 9 22620 昨天 18:55",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493630.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-16095055b142dfb5",
-      "category": "重大新闻",
-      "title": "龙虎榜丨机构今日买入这14股，卖出中京电子1.18亿元 共29只个股出现了机构的身影。 7 4206 昨天 18:06",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103493519.html",
-      "published_at": "2026-12-17",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-22 13:42:47+08:00",
+  "last_checked_at": "2026-12-22 17:06:40+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 70347,
-    "covered_stocks": 5435,
-    "notice_rows": 38516,
-    "stock_news_rows": 31831,
+    "rows": 70560,
+    "covered_stocks": 5438,
+    "notice_rows": 38574,
+    "stock_news_rows": 31986,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
