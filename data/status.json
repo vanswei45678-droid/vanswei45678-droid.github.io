@@ -4,8 +4,8 @@
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-23T16:45:53+08:00",
-      "finished_at": "2026-12-23T16:46:08+08:00",
+      "started_at": "2026-12-24T01:33:51+08:00",
+      "finished_at": "2026-12-24T01:34:08+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,8 +46,8 @@
     "liquidity": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-23T16:46:08+08:00",
-      "finished_at": "2026-12-23T16:46:09+08:00",
+      "started_at": "2026-12-24T01:34:08+08:00",
+      "finished_at": "2026-12-24T01:34:09+08:00",
       "error": "DataFetchError('DR与Shibor数据源均失败')",
       "cached_rows": 5056,
       "latest_date": "20261113",
@@ -344,8 +344,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-23T02:10:45+08:00",
-      "finished_at": "2026-12-23T02:10:48+08:00",
+      "started_at": "2026-12-24T01:34:09+08:00",
+      "finished_at": "2026-12-24T01:34:13+08:00",
       "latest_date": "20261217",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -371,8 +371,8 @@
     "messages": {
       "status": "success",
       "latest_date": "20261224",
-      "rows": 72930,
-      "cached_rows": 72930,
+      "rows": 72927,
+      "cached_rows": 72927,
       "covered_stocks": 5444,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
       "error": null
@@ -386,7 +386,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-24T00:22:16+08:00",
-  "overall_status": "success",
-  "last_update_mode": "close"
+  "updated_at": "2026-12-24T01:49:46+08:00",
+  "overall_status": "partial",
+  "last_update_mode": "evening"
 }
