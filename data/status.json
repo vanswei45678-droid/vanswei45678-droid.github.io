@@ -4,8 +4,8 @@
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-24T16:49:06+08:00",
-      "finished_at": "2026-12-24T16:49:24+08:00",
+      "started_at": "2026-12-25T01:27:51+08:00",
+      "finished_at": "2026-12-25T01:28:15+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,8 +46,8 @@
     "liquidity": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-24T16:49:24+08:00",
-      "finished_at": "2026-12-24T16:49:30+08:00",
+      "started_at": "2026-12-25T01:28:15+08:00",
+      "finished_at": "2026-12-25T01:28:18+08:00",
       "error": "DataFetchError('DR与Shibor数据源均失败')",
       "cached_rows": 5056,
       "latest_date": "20261113",
@@ -344,8 +344,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-24T02:05:33+08:00",
-      "finished_at": "2026-12-24T02:05:36+08:00",
+      "started_at": "2026-12-25T01:28:18+08:00",
+      "finished_at": "2026-12-25T01:28:21+08:00",
       "latest_date": "20261217",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -368,11 +368,11 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261225",
-      "rows": 73477,
-      "cached_rows": 73477,
-      "covered_stocks": 5455,
+      "rows": 73069,
+      "cached_rows": 73069,
+      "covered_stocks": 5453,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "000619.SZ: Timeout('Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')"
+      "error": "300665.SZ: ConnectionError('Failed to perform, curl: (56) Recv failure: Connection reset by peer. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')"
     },
     "market_tracking": {
       "status": "success",
@@ -383,7 +383,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-25T00:17:12+08:00",
+  "updated_at": "2026-12-25T01:41:48+08:00",
   "overall_status": "partial",
-  "last_update_mode": "close"
+  "last_update_mode": "evening"
 }
