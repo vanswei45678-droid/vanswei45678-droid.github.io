@@ -4,8 +4,8 @@
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-24T01:52:58+08:00",
-      "finished_at": "2026-12-24T01:53:12+08:00",
+      "started_at": "2026-12-24T16:49:06+08:00",
+      "finished_at": "2026-12-24T16:49:24+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,8 +46,8 @@
     "liquidity": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-24T01:53:12+08:00",
-      "finished_at": "2026-12-24T01:53:15+08:00",
+      "started_at": "2026-12-24T16:49:24+08:00",
+      "finished_at": "2026-12-24T16:49:30+08:00",
       "error": "DataFetchError('DR与Shibor数据源均失败')",
       "cached_rows": 5056,
       "latest_date": "20261113",
@@ -369,13 +369,13 @@
       "source": "东方财富行情中心代码列表"
     },
     "messages": {
-      "status": "partial",
+      "status": "success",
       "latest_date": "20261224",
-      "rows": 71377,
-      "cached_rows": 71377,
-      "covered_stocks": 5432,
+      "rows": 73577,
+      "cached_rows": 73577,
+      "covered_stocks": 5451,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "20261203: ChunkedEncodingError(ProtocolError(\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe')))"
+      "error": null
     },
     "market_tracking": {
       "status": "success",
@@ -386,7 +386,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-24T13:08:20+08:00",
-  "overall_status": "success",
-  "last_update_mode": "global"
+  "updated_at": "2026-12-24T17:04:31+08:00",
+  "overall_status": "partial",
+  "last_update_mode": "macro"
 }
