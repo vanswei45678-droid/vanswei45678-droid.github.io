@@ -4,8 +4,8 @@
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-25T01:27:51+08:00",
-      "finished_at": "2026-12-25T01:28:15+08:00",
+      "started_at": "2026-12-25T16:59:22+08:00",
+      "finished_at": "2026-12-25T16:59:41+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,8 +46,8 @@
     "liquidity": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-25T01:28:15+08:00",
-      "finished_at": "2026-12-25T01:28:18+08:00",
+      "started_at": "2026-12-25T16:59:41+08:00",
+      "finished_at": "2026-12-25T16:59:45+08:00",
       "error": "DataFetchError('DR与Shibor数据源均失败')",
       "cached_rows": 5056,
       "latest_date": "20261113",
@@ -368,9 +368,9 @@
     "messages": {
       "status": "success",
       "latest_date": "20261225",
-      "rows": 73175,
-      "cached_rows": 73175,
-      "covered_stocks": 5453,
+      "rows": 73395,
+      "cached_rows": 73395,
+      "covered_stocks": 5456,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
       "error": null
     },
@@ -383,7 +383,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-25T12:43:04+08:00",
-  "overall_status": "success",
-  "last_update_mode": "global"
+  "updated_at": "2026-12-25T17:18:49+08:00",
+  "overall_status": "partial",
+  "last_update_mode": "macro"
 }
