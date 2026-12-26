@@ -4,8 +4,8 @@
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-26T16:38:16+08:00",
-      "finished_at": "2026-12-26T16:38:37+08:00",
+      "started_at": "2026-12-27T00:39:33+08:00",
+      "finished_at": "2026-12-27T00:39:53+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,8 +46,8 @@
     "liquidity": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-26T16:38:37+08:00",
-      "finished_at": "2026-12-26T16:38:40+08:00",
+      "started_at": "2026-12-27T00:39:53+08:00",
+      "finished_at": "2026-12-27T00:39:55+08:00",
       "error": "DataFetchError('DR与Shibor数据源均失败')",
       "cached_rows": 5056,
       "latest_date": "20261113",
@@ -344,8 +344,8 @@
     "fund_subscription": {
       "status": "success",
       "rows": 300,
-      "started_at": "2026-12-26T01:25:09+08:00",
-      "finished_at": "2026-12-26T01:25:12+08:00",
+      "started_at": "2026-12-27T00:39:55+08:00",
+      "finished_at": "2026-12-27T00:40:02+08:00",
       "latest_date": "20261217",
       "total_cached_rows": 300,
       "note": "公开字段为募集份额（亿份）；按基金常见初始面值1元/份近似展示募集规模（亿元），并非基金存续期每日净申购额。",
@@ -367,12 +367,12 @@
     },
     "messages": {
       "status": "partial",
-      "latest_date": "20261226",
-      "rows": 71995,
-      "cached_rows": 71995,
-      "covered_stocks": 5456,
+      "latest_date": "20261227",
+      "rows": 71350,
+      "cached_rows": 71350,
+      "covered_stocks": 5451,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "20261203: ChunkedEncodingError(ProtocolError(\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe')))"
+      "error": "20261227: KeyError('代码')；688013.SH: Timeout('Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')"
     },
     "market_tracking": {
       "status": "success",
@@ -383,7 +383,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-26T17:01:01+08:00",
+  "updated_at": "2026-12-27T00:57:40+08:00",
   "overall_status": "partial",
-  "last_update_mode": "macro"
+  "last_update_mode": "evening"
 }
