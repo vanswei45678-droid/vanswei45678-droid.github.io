@@ -368,8 +368,8 @@
     "messages": {
       "status": "success",
       "latest_date": "20261226",
-      "rows": 73675,
-      "cached_rows": 73675,
+      "rows": 73680,
+      "cached_rows": 73680,
       "covered_stocks": 5467,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
       "error": null
@@ -383,7 +383,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-26T10:52:54+08:00",
+  "updated_at": "2026-12-26T12:43:26+08:00",
   "overall_status": "success",
   "last_update_mode": "global"
 }
