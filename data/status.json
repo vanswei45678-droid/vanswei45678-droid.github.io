@@ -4,8 +4,8 @@
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2026-12-27T00:39:33+08:00",
-      "finished_at": "2026-12-27T00:39:53+08:00",
+      "started_at": "2026-12-27T16:48:01+08:00",
+      "finished_at": "2026-12-27T16:48:16+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,8 +46,8 @@
     "liquidity": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-27T00:39:53+08:00",
-      "finished_at": "2026-12-27T00:39:55+08:00",
+      "started_at": "2026-12-27T16:48:16+08:00",
+      "finished_at": "2026-12-27T16:48:18+08:00",
       "error": "DataFetchError('DR与Shibor数据源均失败')",
       "cached_rows": 5056,
       "latest_date": "20261113",
@@ -368,11 +368,11 @@
     "messages": {
       "status": "partial",
       "latest_date": "20261227",
-      "rows": 71344,
-      "cached_rows": 71344,
-      "covered_stocks": 5451,
+      "rows": 67830,
+      "cached_rows": 67830,
+      "covered_stocks": 5426,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "20261227: KeyError('代码')；688227.SH: Timeout('Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')"
+      "error": "20261227: KeyError('代码')；20261226: ChunkedEncodingError(ProtocolError(\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe')))；20261202: ChunkedEncodingError(ProtocolError(\"Connection broken: BrokenPipeError(32, 'Broken pipe')\", BrokenPipeError(32, 'Broken pipe')))"
     },
     "market_tracking": {
       "status": "success",
@@ -383,7 +383,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-27T12:18:44+08:00",
-  "overall_status": "success",
-  "last_update_mode": "global"
+  "updated_at": "2026-12-27T17:05:26+08:00",
+  "overall_status": "partial",
+  "last_update_mode": "macro"
 }
