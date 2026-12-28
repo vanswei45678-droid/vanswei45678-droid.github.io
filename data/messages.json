@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 05:20:25+08:00",
+  "updated_at": "2026-12-29 05:52:18+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -124,6 +124,62 @@
     {
       "id": "auto-yicai-6f7e2f31d1d60553",
       "category": "重大新闻",
+      "title": "晚间公告丨12月28日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 5 21473 昨天 18:45",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103510138.html",
+      "published_at": "2026-12-29",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-cec37b591935db5d",
+      "category": "重大新闻",
+      "title": "龙虎榜丨机构今日买入这20股，卖出凯莱英7743万元 共31只个股出现了机构的身影。 5 7244 昨天 18:05",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103510069.html",
+      "published_at": "2026-12-29",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-3d9c18ec6d63ae21",
+      "category": "重大新闻",
+      "title": "观望升温？ 4020 昨天 17:36",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103510006.html",
+      "published_at": "2026-12-29",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-0a00a9bb5813e2dc",
+      "category": "重大新闻",
+      "title": "连板股追踪丨A股今日共54只个股涨停 这只数据安全股3连板 量子科技板块浙江东方2连板。一图速览今日连板股>> 5725 昨天 15:57",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103509752.html",
+      "published_at": "2026-12-29",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-6f7e2f31d1d60553",
+      "category": "重大新闻",
       "title": "晚间公告丨12月28日这些公告有看头 以下是第一财经对一些重要公告的汇总，供投资者参考。 5 21225 昨天 18:45",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
@@ -156,20 +212,6 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103510006.html",
-      "published_at": "2026-12-29",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-0a00a9bb5813e2dc",
-      "category": "重大新闻",
-      "title": "连板股追踪丨A股今日共54只个股涨停 这只数据安全股3连板 量子科技板块浙江东方2连板。一图速览今日连板股>> 5725 昨天 15:57",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103509752.html",
       "published_at": "2026-12-29",
       "symbols": [
         "A股"
@@ -1744,48 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-d1062bd82c8480fd",
-      "category": "重大新闻",
-      "title": "从数倍暴涨到“A字”回撤，存储板块明年或将结构性分化 从 \"印钞机\"行情到“A字”估值回撤 1912 昨天 20:45",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103502068.html",
-      "published_at": "2026-12-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-f97f7c9133f65e31",
-      "category": "重大新闻",
-      "title": "未来20·2026 A股上市公司成长力年会：从价值发现迈向生态赋能，共探穿越周期新路径 2067 昨天 23:46",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103502293.html",
-      "published_at": "2026-12-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-c0b95f55383ef280",
-      "category": "重大新闻",
-      "title": "30家公司冲刺年末A股分红窗口，60多亿元“现金红包”将到账 部分公司是上市以来首次推出三季报分红，还有公司曾修订分配预案，提高了每股派现金额。 2501 昨天",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103502160.html",
-      "published_at": "2026-12-23",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-29 05:20:25+08:00",
+  "last_checked_at": "2026-12-29 05:52:18+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 71335,
+    "rows": 71334,
     "covered_stocks": 5446,
     "notice_rows": 39539,
-    "stock_news_rows": 31796,
+    "stock_news_rows": 31795,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
