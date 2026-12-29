@@ -55,11 +55,11 @@
     },
     "market": {
       "status": "success",
-      "rows": 24496,
-      "started_at": "2026-12-29T05:28:10+08:00",
-      "finished_at": "2026-12-29T05:28:33+08:00",
-      "latest_date": "20261228",
-      "total_cached_rows": 34498,
+      "rows": 24500,
+      "started_at": "2026-12-29T12:16:41+08:00",
+      "finished_at": "2026-12-29T12:17:03+08:00",
+      "latest_date": "20261229",
+      "total_cached_rows": 34500,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -147,22 +147,22 @@
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1711,
+          "rows": 1713,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1711,
+          "rows": 1713,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34498
+      "cached_rows": 34500
     },
     "global_macro": {
       "status": "success",
       "rows": 2,
-      "started_at": "2026-12-29T05:28:33+08:00",
-      "finished_at": "2026-12-29T05:40:05+08:00",
+      "started_at": "2026-12-29T12:17:03+08:00",
+      "finished_at": "2026-12-29T12:28:36+08:00",
       "latest_date": "20261224",
       "total_cached_rows": 30178,
       "source_details": {
@@ -302,8 +302,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2026-12-29T05:40:54+08:00",
-      "finished_at": "2026-12-29T05:40:54+08:00",
+      "started_at": "2026-12-29T12:28:36+08:00",
+      "finished_at": "2026-12-29T12:28:36+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -369,13 +369,13 @@
       "source": "东方财富行情中心代码列表"
     },
     "messages": {
-      "status": "success",
+      "status": "partial",
       "latest_date": "20261229",
-      "rows": 71334,
-      "cached_rows": 71334,
-      "covered_stocks": 5446,
+      "rows": 71506,
+      "cached_rows": 71506,
+      "covered_stocks": 5448,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": null
+      "error": "fetch_first_finance: HTTPSConnectionPool(host='www.yicai.com', port=443): Read timed out."
     },
     "market_tracking": {
       "status": "success",
@@ -386,7 +386,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-29T05:53:27+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "all"
+  "updated_at": "2026-12-29T12:45:39+08:00",
+  "overall_status": "success",
+  "last_update_mode": "global"
 }
