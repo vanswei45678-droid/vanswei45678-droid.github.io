@@ -369,13 +369,13 @@
       "source": "东方财富行情中心代码列表"
     },
     "messages": {
-      "status": "partial",
+      "status": "success",
       "latest_date": "20261229",
-      "rows": 71506,
-      "cached_rows": 71506,
+      "rows": 71528,
+      "cached_rows": 71528,
       "covered_stocks": 5448,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "fetch_first_finance: HTTPSConnectionPool(host='www.yicai.com', port=443): Read timed out."
+      "error": null
     },
     "market_tracking": {
       "status": "success",
@@ -386,7 +386,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-29T12:45:39+08:00",
+  "updated_at": "2026-12-29T14:02:47+08:00",
   "overall_status": "success",
   "last_update_mode": "global"
 }
