@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 02:17:33+08:00",
+  "updated_at": "2026-12-31 02:48:37+08:00",
   "timezone": "Asia/Shanghai",
   "schedule": [
     "08:00",
@@ -110,6 +110,76 @@
     {
       "id": "auto-yicai-b896748fe1be6148",
       "category": "重大新闻",
+      "title": "重整、易主、并购均未奏效，*ST利源上市16年后锁定面值退市 已经连续17个交易日均低于1元，即便后续3个交易日连续涨停也难以改变退市结局。 2005 昨天 2",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103514385.html",
+      "published_at": "2026-12-31",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-69108e92d7e87f76",
+      "category": "重大新闻",
+      "title": "违规占款近17亿还没还，ST联光大股东又曝20亿违规担保 上市25年之后，ST联光在今年首度“戴帽”。 5074 昨天 22:26",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103514355.html",
+      "published_at": "2026-12-31",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-baaa938a72e35c6c",
+      "category": "重大新闻",
+      "title": "31省A股市值年度盘点：16省破万亿，北京居首、上海科创板第一 红利板块市值的增长使得北京的市值，下半年逆势增长。 10127 昨天 19:51",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103514162.html",
+      "published_at": "2026-12-31",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-fc9bce5eb52ece8e",
+      "category": "重大新闻",
+      "title": "试点扩容、T类份额落地，基金投顾从“拿牌”走向“留客” 基金投顾离真正的买方时代还有多远 2594 昨天 19:37",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103514109.html",
+      "published_at": "2026-12-31",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-da1c13a7b69043bc",
+      "category": "重大新闻",
+      "title": "美联储加息预期叠加年末“挤兑”，现货黄金退守3500美元关口 现货黄金在美联储会议纪要公布前夕延续弱势，12月30日收跌最低下探至3530美元/盎司，连续三个交",
+      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
+      "source": "第一财经",
+      "source_url": "https://www.yicai.com/news/103514104.html",
+      "published_at": "2026-12-31",
+      "symbols": [
+        "A股"
+      ],
+      "importance": "normal",
+      "status": "自动抓取"
+    },
+    {
+      "id": "auto-yicai-b896748fe1be6148",
+      "category": "重大新闻",
       "title": "重整、易主、并购均未奏效，*ST利源上市16年后锁定面值退市 已经连续17个交易日均低于1元，即便后续3个交易日连续涨停也难以改变退市结局。 1943 昨天 2",
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
@@ -156,20 +226,6 @@
       "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
       "source": "第一财经",
       "source_url": "https://www.yicai.com/news/103514109.html",
-      "published_at": "2026-12-31",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-da1c13a7b69043bc",
-      "category": "重大新闻",
-      "title": "美联储加息预期叠加年末“挤兑”，现货黄金退守3500美元关口 现货黄金在美联储会议纪要公布前夕延续弱势，12月30日收跌最低下探至3530美元/盎司，连续三个交",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103514104.html",
       "published_at": "2026-12-31",
       "symbols": [
         "A股"
@@ -1730,62 +1786,6 @@
       ],
       "importance": "normal",
       "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-fdcc2cd0d20df5bf",
-      "category": "重大新闻",
-      "title": "协同稳市！潘功胜与吴清罕见“举行会谈”，深入讨论提供充足流动性保障等 罕见 5 19861 昨天 19:10",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103505715.html",
-      "published_at": "2026-12-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-778835b8b5e0e6f3",
-      "category": "重大新闻",
-      "title": "上交所优化REITs发行交易机制，配套推进REITs ETF、纳入沪深港通 “推动市场从‘重发行’向‘发行与持续运营并重’转变。” 920 昨天 22:57",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103506056.html",
-      "published_at": "2026-12-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-fdcc2cd0d20df5bf",
-      "category": "重大新闻",
-      "title": "协同稳市！潘功胜与吴清罕见“举行会谈”，深入讨论提供充足流动性保障等 罕见 5 18652 昨天 19:10",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103505715.html",
-      "published_at": "2026-12-25",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
-    },
-    {
-      "id": "auto-yicai-3472d15f8a8aa243",
-      "category": "重大新闻",
-      "title": "收盘｜沪指涨0.14% 机器人产业链领涨 沪深两市成交额1.2万亿，刷新年内新低，较上一个交易日缩量1127亿。 10034 1小时前",
-      "summary": "第一财经A股频道公开网页更新，需结合正文进一步提取涉及股票代码、板块和影响方向。",
-      "source": "第一财经",
-      "source_url": "https://www.yicai.com/news/103505246.html",
-      "published_at": "2026-12-24",
-      "symbols": [
-        "A股"
-      ],
-      "importance": "normal",
-      "status": "自动抓取"
     }
   ],
   "report_templates": [
@@ -1835,13 +1835,13 @@
       "example": "优先记录可公开访问或授权转载内容"
     }
   ],
-  "last_checked_at": "2026-12-31 02:17:33+08:00",
+  "last_checked_at": "2026-12-31 02:48:37+08:00",
   "market_feed": {
     "days": 31,
-    "rows": 77179,
+    "rows": 77175,
     "covered_stocks": 5480,
     "notice_rows": 44561,
-    "stock_news_rows": 32618,
+    "stock_news_rows": 32614,
     "source": "东方财富公告大全、东方财富个股新闻"
   }
 }
