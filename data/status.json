@@ -369,13 +369,13 @@
       "source": "东方财富行情中心代码列表"
     },
     "messages": {
-      "status": "partial",
+      "status": "success",
       "latest_date": "20261230",
-      "rows": 74372,
-      "cached_rows": 74372,
+      "rows": 74401,
+      "cached_rows": 74401,
       "covered_stocks": 5471,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "600666.SH: ConnectionError('Failed to perform, curl: (56) Recv failure: Connection reset by peer. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')"
+      "error": null
     },
     "market_tracking": {
       "status": "success",
@@ -386,7 +386,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2026-12-30T11:19:48+08:00",
+  "updated_at": "2026-12-30T13:10:30+08:00",
   "overall_status": "success",
   "last_update_mode": "global"
 }
