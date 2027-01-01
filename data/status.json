@@ -56,8 +56,8 @@
     "market": {
       "status": "success",
       "rows": 24538,
-      "started_at": "2027-01-01T10:55:13+08:00",
-      "finished_at": "2027-01-01T10:55:34+08:00",
+      "started_at": "2027-01-02T00:55:38+08:00",
+      "finished_at": "2027-01-02T00:56:01+08:00",
       "latest_date": "20261231",
       "total_cached_rows": 34538,
       "symbols": {
@@ -203,8 +203,8 @@
     "valuation": {
       "status": "success",
       "rows": 765,
-      "started_at": "2027-01-01T02:49:59+08:00",
-      "finished_at": "2027-01-01T02:50:22+08:00",
+      "started_at": "2027-01-02T00:56:01+08:00",
+      "finished_at": "2027-01-02T00:56:25+08:00",
       "latest_date": "20261231",
       "total_cached_rows": 23727,
       "indices": {
@@ -302,8 +302,8 @@
     "deviation": {
       "status": "success",
       "rows": 2175,
-      "started_at": "2027-01-01T11:07:06+08:00",
-      "finished_at": "2027-01-01T11:07:06+08:00",
+      "started_at": "2027-01-02T00:56:25+08:00",
+      "finished_at": "2027-01-02T00:56:25+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 2175,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -354,8 +354,8 @@
     "sentiment": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2027-01-01T02:50:22+08:00",
-      "finished_at": "2027-01-01T02:50:22+08:00",
+      "started_at": "2027-01-02T00:56:25+08:00",
+      "finished_at": "2027-01-02T00:56:25+08:00",
       "latest_date": "20261127",
       "total_cached_rows": 63,
       "skipped": true,
@@ -370,12 +370,12 @@
     },
     "messages": {
       "status": "partial",
-      "latest_date": "20270101",
-      "rows": 76670,
-      "cached_rows": 76670,
-      "covered_stocks": 5478,
+      "latest_date": "20270102",
+      "rows": 74371,
+      "cached_rows": 74371,
+      "covered_stocks": 5464,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "688209.SH: Timeout('Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')；301392.SZ: Timeout('Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')"
+      "error": "20270102: KeyError('代码')"
     },
     "market_tracking": {
       "status": "success",
@@ -386,7 +386,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2027-01-01T18:01:05+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "macro"
+  "updated_at": "2027-01-02T01:15:39+08:00",
+  "overall_status": "success",
+  "last_update_mode": "close"
 }
