@@ -369,13 +369,13 @@
       "source": "东方财富行情中心代码列表"
     },
     "messages": {
-      "status": "success",
+      "status": "partial",
       "latest_date": "20270101",
-      "rows": 76689,
-      "cached_rows": 76689,
+      "rows": 76686,
+      "cached_rows": 76686,
       "covered_stocks": 5478,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": null
+      "error": "002817.SZ: Timeout('Failed to perform, curl: (28) Connection timed out after 10001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')"
     },
     "market_tracking": {
       "status": "success",
@@ -386,7 +386,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2027-01-01T11:21:38+08:00",
+  "updated_at": "2027-01-01T13:28:13+08:00",
   "overall_status": "success",
   "last_update_mode": "global"
 }
