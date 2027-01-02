@@ -4,8 +4,8 @@
     "macro": {
       "status": "success",
       "rows": 171,
-      "started_at": "2027-01-02T02:50:32+08:00",
-      "finished_at": "2027-01-02T02:50:47+08:00",
+      "started_at": "2027-01-02T17:05:51+08:00",
+      "finished_at": "2027-01-02T17:06:06+08:00",
       "latest_date": "202609",
       "total_cached_rows": 171,
       "source_details": {
@@ -46,8 +46,8 @@
     "liquidity": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2027-01-02T02:50:47+08:00",
-      "finished_at": "2027-01-02T02:50:49+08:00",
+      "started_at": "2027-01-02T17:06:06+08:00",
+      "finished_at": "2027-01-02T17:06:08+08:00",
       "error": "DataFetchError('DR与Shibor数据源均失败')",
       "cached_rows": 5056,
       "latest_date": "20261113",
@@ -371,11 +371,11 @@
     "messages": {
       "status": "partial",
       "latest_date": "20270102",
-      "rows": 74374,
-      "cached_rows": 74374,
+      "rows": 74383,
+      "cached_rows": 74383,
       "covered_stocks": 5464,
       "source": "东方财富公告大全 + 东方财富个股新闻 + 财经媒体公开网页",
-      "error": "20270102: KeyError('代码')；300662.SZ: Timeout('Failed to perform, curl: (28) Connection timed out after 10000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.')"
+      "error": "20270102: KeyError('代码')"
     },
     "market_tracking": {
       "status": "success",
@@ -386,7 +386,7 @@
       "note": "每日随网站数据更新自动重算；政策环境当前为代理指标，后续可接政策事件库。"
     }
   },
-  "updated_at": "2027-01-02T12:57:40+08:00",
-  "overall_status": "success",
-  "last_update_mode": "global"
+  "updated_at": "2027-01-02T17:23:17+08:00",
+  "overall_status": "partial",
+  "last_update_mode": "macro"
 }
